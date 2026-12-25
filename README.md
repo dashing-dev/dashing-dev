@@ -1,32 +1,44 @@
-[![An image of @dashingdev's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/dashingdev)](https://holopin.io/@dashingdev)
+# Hey, I'm Sanjay!
 
-<h1 align="center">Hi 👋, I'm Sanjay Bhandari</h1>
-<h3 align="center">A passionate Backend developer</h3>
+Electronics & Communication Engineering student from Nepal. I like making things with code, circuits, microcontrollers and occasionally, things that probably didn't need to be automated.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dashing-dev&label=Profile%20views&color=0e75b6&style=flat" alt="dashing-dev" /> </p>
+I'm interested in **embedded systems, electronics, robotics and communication engineering**, but I also spend a fair amount of time building software and figuring out how to make technology useful outside a development environment.
 
-- 🔭 I’m currently working on **Community-app**
+### A little about what I do
 
-- 🌱 I’m currently learning **Django**
+- Play around with ESP32, STM32, Raspberry Pi and other hardware.
+- Build robots, electronic prototypes and IoT systems.
+- Develop software, backend systems and digital infrastructure.
+- Explore communication systems, modelling and applied research.
+- Get involved in robotics, STEM education and tech communities.
 
-- 👯 I’m looking to collaborate on [Important sites nepal](https://github.com/dashing-dev/Important-sites-Nepal)
+### Things I've worked on
 
-- 💬 Ask me about **Python ,Robotics**
+A few notable projects and initiatives:
 
-- 📫 How to reach me **yousure90@gmail.com**
+- **Multihop Baseline Model** – Computational modelling and experimentation.
+- **Disaster Management System** – Software for disaster-related information and coordination.
+- **Hospital Digital Infrastructure** – Building digital systems for healthcare operations.
+- **Swarnabindu Prashan** – Patient management software.
+- **Blare** – A little ESP32-powered desk gadget.
+- **OpenField & SensorTrust** – Environmental monitoring and sensor reliability initiatives.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/sanjay bhandari" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sanjay bhandari" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/essaycom" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="essay.com" height="30" width="40" /></a>
-</p>
+I also enjoy robotics competitions, mentoring students, organising workshops and working with people who like building things.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+### My toolbox
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dashing-dev&show_icons=true&locale=en&layout=compact" alt="dashing-dev" /></p>
+`Python` `C` `JavaScript` `TypeScript` `Django` `ESP32` `STM32` `Arduino` `Raspberry Pi` `KiCad` `PostgreSQL` `Git` `LoRa` `RFID`
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dashing-dev&show_icons=true&locale=en" alt="dashing-dev" /></p>
+### What I'm up to
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dashing-dev&" alt="dashing-dev" /></p>
+Currently studying Electronics, Communication and Automation Engineering, exploring embedded systems and communication technologies, and working on projects that combine hardware, software and real-world applications.
 
+### Find me elsewhere
+
+[![Website](https://img.shields.io/badge/Website-sanjay--bhandari.com.np-222?style=flat-square&logo=googlechrome&logoColor=white)](https://www.sanjay-bhandari.com.np)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sanjay%20Bhandari-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sanjay-bhandari-dashing-dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-dashing--dev-181717?style=flat-square&logo=github)](https://github.com/dashing-dev)
+
+---
+
+*Learn. Build. Earn. Repeat.*
